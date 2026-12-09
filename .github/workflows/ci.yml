@@ -45,9 +45,13 @@ jobs:
       - name: Pick a simulator destination
         id: sim
         run: |
+          # Prefer standard iPhone 17/18 simulators: exotic devices (e.g. the
+          # foldable "iPhone Duo") expose a different accessibility tree and
+          # break the tab-bar UI tests.
           DEVICE=$(xcrun simctl list devices available --json | jq -r '
             [.devices[][] | select(.isAvailable == true and (.name | startswith("iPhone")))]
-            | sort_by(.name) | last | .udid')
+            | ((map(select(.name | test("^iPhone (17|18)"))) | sort_by(.name)) + .)
+            | first | .udid')
           if [ -z "$DEVICE" ] || [ "$DEVICE" = "null" ]; then
             echo "No available iPhone simulator found" >&2
             exit 1
