@@ -1,5 +1,9 @@
 # Spendly
 
+![CI](https://github.com/mekkolodziejski/spendly/actions/workflows/ci.yml/badge.svg)
+![Swift](https://img.shields.io/badge/Swift-6.4-F05138?logo=swift&logoColor=white)
+![Platforms](https://img.shields.io/badge/platforms-iOS%20%C2%B7%20Flutter%20%C2%B7%20Android%20%C2%B7%20Web-000000)
+
 A polished native iOS personal finance application built with **SwiftUI**, **SwiftData** and the **Charts** framework. Spendly runs completely offline — all data is stored on-device — and demonstrates professional Swift development practices: modular MVVM architecture, exact `Decimal`-based money handling, dependency injection, Swift Concurrency, and an automated test suite.
 
 > Portfolio-grade reference application. No third-party dependencies.
