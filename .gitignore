@@ -1,0 +1,19 @@
+# Xcode
+build/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/swiftpm/
+DerivedData/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+*.playgroundtiming
+
+# macOS
+.DS_Store
+
+# CI
+*.xcresult
+
+# App sandbox / temporary
+*.xcuserstate
