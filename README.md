@@ -132,7 +132,8 @@ Import rules:
 
 ## Requirements
 
-- Xcode 26.0 or later (developed with Xcode 27.2, Swift 6.4)
+- Xcode 27.0 or later (developed with Xcode 27.2, Swift 6.4) — the project
+  uses the Xcode 27 project format
 - iOS 26.0+
 - No third-party dependencies
 
